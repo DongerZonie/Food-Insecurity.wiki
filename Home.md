@@ -1,0 +1,1 @@
+The Food Insecurity Game is both an educational resource for nutrition and sociology students studying food insecurity; as well as an open framework to create empathy based visual novels that can follow a dynamic decision tree model.
